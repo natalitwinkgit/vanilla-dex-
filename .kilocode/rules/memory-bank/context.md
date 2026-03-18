@@ -2,7 +2,7 @@
 
 ## Current State
 
-**Template Status**: ✅ Ready for development
+**App Status**: ✅ VanillaDex — Pokémon Encyclopedia built and deployed
 
 The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. It's ready for AI-assisted expansion to build any type of application.
 
@@ -14,14 +14,30 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 - [x] ESLint configuration
 - [x] Memory bank documentation
 - [x] Recipe system for common features
+- [x] VanillaDex Pokémon encyclopedia (Vanilla JS, no frameworks)
+  - [x] Gallery with Gen 1 (151) Pokémon, type-colored cards
+  - [x] Infinite scroll (20 per batch, IntersectionObserver)
+  - [x] Live search + type filter buttons + sort dropdown
+  - [x] Detail modal: stats with animated bars, abilities, evolution chain
+  - [x] Skeleton loading screens
+  - [x] Favorites system with localStorage persistence
+  - [x] Dark/Light theme toggle with localStorage
+  - [x] Pokémon comparison tool (select 2, side-by-side stats)
+  - [x] In-memory API cache to minimize network requests
+  - [x] Fully responsive design (mobile + desktop)
 
 ## Current Structure
 
 | File/Directory | Purpose | Status |
 |----------------|---------|--------|
-| `src/app/page.tsx` | Home page | ✅ Ready |
-| `src/app/layout.tsx` | Root layout | ✅ Ready |
-| `src/app/globals.css` | Global styles | ✅ Ready |
+| `public/index.html` | VanillaDex app shell | ✅ Built |
+| `public/styles.css` | Full responsive CSS | ✅ Built |
+| `public/src/api.js` | PokéAPI fetch layer + cache | ✅ Built |
+| `public/src/ui.js` | DOM rendering functions | ✅ Built |
+| `public/src/main.js` | App orchestration + state | ✅ Built |
+| `src/app/page.tsx` | Redirects to VanillaDex | ✅ Updated |
+| `src/app/layout.tsx` | Root layout (minimal) | ✅ Updated |
+| `next.config.ts` | Rewrite /pokedex → /index.html | ✅ Updated |
 | `.kilocode/` | AI context & recipes | ✅ Ready |
 
 ## Current Focus
@@ -85,3 +101,4 @@ export async function GET() {
 | Date | Changes |
 |------|---------|
 | Initial | Template created with base setup |
+| 2026-03-18 | Built complete VanillaDex Pokémon encyclopedia — Vanilla JS, all bonus features included |
